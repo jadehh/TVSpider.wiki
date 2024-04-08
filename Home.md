@@ -1,1 +1,1 @@
-Welcome to the TVSpider wiki!
+Welcome to the TV wiki!
