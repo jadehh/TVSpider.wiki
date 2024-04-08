@@ -3,7 +3,7 @@
 https://gh.con.sh/https://raw.githubusercontent.com/jadehh/TVSpider/js/tv_config.json
 ```
 
-## CatVodOpen
+# CatVodOpen
 > 注意使用Gitee或Github导入，并设置为私有仓库，<font color="red">CatVodOpen仅支持私有仓库</font>
 V1.1.3版本以上
 ```bash
